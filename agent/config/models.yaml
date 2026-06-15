@@ -1,0 +1,22 @@
+models:
+  # Local OpenAI-compatible server, such as LM Studio, llama.cpp server, or vLLM.
+  # Start the model server first, then make model_name match the served model id.
+  - provider: openai
+    model_name: text2sql
+    api_key: lmstudio
+    base_url: http://localhost:8080/v1
+    tool_choice: auto
+
+  # Official OpenAI API example. Export OPENAI_API_KEY before running the agent.
+  - provider: openai
+    model_name: gpt-4.1-mini
+    api_key: ${OPENAI_API_KEY}
+    base_url: null
+    tool_choice: auto
+
+  # OpenRouter example. Export OPENROUTER_API_KEY and set model_name as needed.
+  - provider: openrouter
+    model_name: qwen/qwen3-4b
+    api_key: ${OPENROUTER_API_KEY}
+    base_url: null
+    tool_choice: auto

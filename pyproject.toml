@@ -1,0 +1,17 @@
+[project]
+name = "rede-saude-publica-agent"
+version = "0.1.0"
+description = "Self-contained public-health Text-to-SQL agent artifact for the Distilled SLMs for Text-to-SQL (PT) collection."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "openai>=1.0",
+  "pandas>=2.0",
+  "prompt-toolkit>=3.0",
+  "psycopg2-binary>=2.9",
+  "pyyaml>=6.0",
+  "rich>=13.0",
+]
+
+[tool.uv]
+package = false

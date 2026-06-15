@@ -1,0 +1,17 @@
+name: rede_saude_publica
+description: Banco sintético em português sobre rede de saúde pública brasileira para testes de generalização Text-to-SQL.
+dbms: postgres
+default_schema: saude_publica
+metadata_dir: metadata
+prompt_context_path: prompt_context.md
+setup_sql_path: setup.sql
+question_set_path: test_set.json
+statement_timeout: 90s
+client_encoding: utf-8
+output_subdir: rede_saude_publica
+connection:
+  host: ${SQL_AGENT_PG_HOST:-127.0.0.1}
+  port: ${SQL_AGENT_PG_PORT:-5432}
+  user: ${SQL_AGENT_PG_USER:-postgres}
+  password: ${SQL_AGENT_PG_PASSWORD:-postgre}
+  database: ${SQL_AGENT_PG_DATABASE:-rede_saude_publica}
